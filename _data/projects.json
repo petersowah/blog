@@ -4,7 +4,7 @@
 			"name": "laravel-cashier-revenue-cat",
 			"lang": "PHP",
 			"url": "https://github.com/petersowah/laravel-cashier-revenue-cat",
-			"description": "A Laravel Cashier driver for RevenueCat — subscription management, webhook handling, iOS and Android."
+			"description": "A Laravel Cashier driver for RevenueCat - subscription management, webhook handling, iOS and Android."
 		},
 		{
 			"name": "laravel-buddy",

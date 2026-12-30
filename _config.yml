@@ -1,32 +1,37 @@
 # Site
 lang: en-GH
 title: "Peter Sowah"
-tagline: "CTO at Mizormor, Accra"
-description: "Peter Sowah is CTO at Mizormor in Accra, Ghana. He writes about PHP, Laravel, Ruby, JavaScript, API design and the systems underneath them."
+tagline: "CTO and software engineer in Accra, Ghana"
+description: "Peter Sowah is a CTO and software engineer in Accra, Ghana, building platforms for African markets with Laravel, TypeScript, Python and Postgres."
+keywords: "Peter Sowah, CTO, software engineer, Accra, Ghana, Laravel, PHP, TypeScript, Python, API design, Africa"
+twitter_handle: "petersowah_"
+og_image: "/images/me.jpeg"
 url: "https://petersowah.dev"
 baseurl: ""
 
 # Navigation
 navigation:
-- text: Writing
-  url: /
-- text: About
-  url: /about/
-- text: Archive
-  url: /archive/
+  - text: Work
+    url: /#work
+  - text: Experience
+    url: /#experience
+  - text: Open source
+    url: /#open-source
+  - text: Writing
+    url: /writing/
+  - text: About
+    url: /about/
 
 # Comments
 disqus: petersowah-dev
 
-# Analytics — set to your GA4 measurement id to enable
+# Analytics - set to your GA4 measurement id to enable
 google_analytics: "UA-87473467-1"
 
 # Build
 highlighter: rouge
 markdown: kramdown
 permalink: /:title
-paginate: 8
-paginate_path: '/page:num/'
 
 kramdown:
   input: GFM
@@ -36,12 +41,14 @@ kramdown:
       line_numbers: false
 
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
 
 sass:
   sass_dir: _sass
   style: compressed
+
+include:
+  - _redirects
 
 exclude:
   - Gemfile
@@ -49,4 +56,6 @@ exclude:
   - README.md
   - LICENSE.md
   - stackbit.yaml
+  - vendor
+  - .bundle
   - .idea

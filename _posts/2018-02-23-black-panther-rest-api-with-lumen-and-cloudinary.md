@@ -2,7 +2,7 @@
 layout: post
 published: false
 title:  "Black Panther REST API with Lumen and Cloudinary"
-description: "Building a REST API for Black Panther characters with Lumen and Cloudinary — routing, migrations, models and image uploads, end to end."
+description: "Building a REST API for Black Panther characters with Lumen and Cloudinary - routing, migrations, models and image uploads, end to end."
 date: 2018-02-23
 tags: [lumen, php, api, cloudinary]
 ---
@@ -20,10 +20,10 @@ Lumen, like any other [framework](https://github.com/showcases/web-application-f
 1. PHP ≥ 7.1.3 (including OpenSSL, PDO and Mbstring PHP extensions must be installed)
 2. [Composer](https://getcomposer.org){:target="_blank"}
 3. A MySQL database([instructions on setup](https://dev.mysql.com/doc/refman/5.7/en/installing.html){:target="_blank"})
-4. A database tool for MySQL(Choose from [here](https://medium.com/bestoflist/20-best-mysql-gui-tools-2017-e1abe055475e){:target="_blank"}) — For managing our MySQL database. I use [SequelPro](https://www.sequelpro.com/){:target="_blank"} because I am on a Mac.
+4. A database tool for MySQL(Choose from [here](https://medium.com/bestoflist/20-best-mysql-gui-tools-2017-e1abe055475e){:target="_blank"}) - For managing our MySQL database. I use [SequelPro](https://www.sequelpro.com/){:target="_blank"} because I am on a Mac.
 
 ## Getting Started
-Let’s dig in. We first pull in the Lumen installer through [Composer](https://getcomposer.org){:target="_blank"} — a PHP Dependency Manager. If you don’t already have Composer, get it [here](https://getcomposer.org/download/){:target="_blank"} and install it globally. We then run the following command to install Lumen on our system. Find instructions on setting up Lumen [here](https://lumen.laravel.com/docs/5.6#installing-lumen){:target="_blank"}.
+Let’s dig in. We first pull in the Lumen installer through [Composer](https://getcomposer.org){:target="_blank"} - a PHP Dependency Manager. If you don’t already have Composer, get it [here](https://getcomposer.org/download/){:target="_blank"} and install it globally. We then run the following command to install Lumen on our system. Find instructions on setting up Lumen [here](https://lumen.laravel.com/docs/5.6#installing-lumen){:target="_blank"}.
 
 With our Lumen setup complete, we create a new project. The command for creating a new Lumen project is;  
 `lumen new [app name]`
@@ -60,14 +60,14 @@ return 'Black Panther API v1.0.0 - Wakanda Forever!';
 
 Save the file and refresh or load http://localhost:8000 to see changes take effect.
 
-## Database — Models and Migrations
+## Database - Models and Migrations
 Lumen makes connecting to databases and running queries extremely simple. Currently Lumen supports four database systems: MySQL, Postgres, SQLite, and SQL Server.
 
 The [Lumen documentation](https://lumen.laravel.com/docs/5.6){:target="_blank"} defines, Migrations as follows;
 
 >Migrations are like version control for your database, allowing your team to easily modify and share the application’s database schema.<cite>[Lumen Docs](https://lumen.laravel.com/docs/5.6){:target="_blank"}</cite>
 
-Models on the other hand, represent knowledge — the underlying, logical structure of data in a software application and the high-level class associated with it. A model could be a single object (rather uninteresting), or it could be some structure of objects. This object model does not contain any information about the user interface.
+Models on the other hand, represent knowledge - the underlying, logical structure of data in a software application and the high-level class associated with it. A model could be a single object (rather uninteresting), or it could be some structure of objects. This object model does not contain any information about the user interface.
 
 Let’s create our migration file to create the Characters table:  
 `php artisan make:migration create_characters_table`
@@ -186,7 +186,7 @@ Cloudinary::config(array(
 ));
 ```
 
-## Routing — The Border Tribe
+## Routing - The Border Tribe
 You will define all of the routes for your application in the `routes/web.php` file. Open this file in your IDE and the code below.
 ```php
 <?php

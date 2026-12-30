@@ -1,0 +1,19 @@
+{%- assign author = site.data.author -%}
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="shell contact__inner">
+    <h2 class="contact__title" id="contact-title">Building something that has to work across Africa? Let’s talk.</h2>
+    <div class="contact__side">
+      <p class="contact__note">{{ author.open_to }}</p>
+      <div class="contact__actions">
+        {%- if author.email and author.email != "" %}
+        <a class="btn" href="mailto:{{ author.email }}">Email me</a>
+        {%- endif %}
+        {%- for link in site.data.social.links %}
+        {%- if link.key == "linkedin" or link.key == "x" %}
+        <a class="btn{% if author.email and author.email != '' %} btn--ghost{% elsif link.key == 'x' %} btn--ghost{% endif %}" href="{{ link.url }}" target="_blank" rel="me noopener" aria-label="Message me on {{ link.title }}">{{ link.title }}</a>
+        {%- endif %}
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,67 +1,78 @@
-@mixin dark-tokens {
-  --ink:        #0B120E;
-  --ink-2:      #111B15;
-  --ink-3:      #18261E;
-  --line:       rgba(232, 227, 214, 0.13);
-  --line-solid: #1F2F25;
-  --text:       #E8E3D6;
-  --text-dim:   #93A296;
-  --gold:       #E4B33F;
-  --gold-ink:   #0B120E;
-  --gold-soft:  rgba(228, 179, 63, 0.13);
-  --clay:       #D4623A;
-  --selection:  rgba(228, 179, 63, 0.26);
+@mixin light-tokens {
+  --bg:         #F3F4F1;
+  --surface:    #FFFFFF;
+  --surface-2:  #E8EAE6;
+  --text:       #12151C;
+  --muted:      #555C6B;
+  --line:       #D6D9DE;
+  --line-strong:#B9BEC7;
+  --accent:     #2B45E0;
+  --accent-ink: #FFFFFF;
+  --accent-soft:rgba(43, 69, 224, 0.09);
+  --branch:     #B07800;
+  --live:       #1F9D55;
+  --selection:  rgba(43, 69, 224, 0.18);
 
-  --c-bg:      #121D17;
-  --c-text:    #D8D4C6;
-  --c-comment: #6E7D72;
-  --c-key:     #E4B33F;
-  --c-string:  #7FC49A;
-  --c-fn:      #7FB4D8;
-  --c-num:     #D4863A;
-  --c-punct:   #8C9A90;
-  --c-var:     #D9948C;
+  --c-bg:      #FFFFFF;
+  --c-text:    #1D2230;
+  --c-comment: #6B7385;
+  --c-key:     #2B45E0;
+  --c-string:  #1E7A4A;
+  --c-fn:      #8A3FC2;
+  --c-num:     #A65B00;
+  --c-punct:   #555C6B;
+  --c-var:     #B0322A;
 }
 
-@mixin light-tokens {
-  --ink:        #E9ECE1;
-  --ink-2:      #F4F6EE;
-  --ink-3:      #DCE1D2;
-  --line:       rgba(14, 24, 17, 0.18);
-  --line-solid: #CCD3C1;
-  --text:       #0E1811;
-  --text-dim:   #4E5E54;
-  --gold:       #7E5A0C;
-  --gold-ink:   #FFFDF5;
-  --gold-soft:  rgba(126, 90, 12, 0.12);
-  --clay:       #99351A;
-  --selection:  rgba(126, 90, 12, 0.2);
+@mixin dark-tokens {
+  --bg:         #0D1424;
+  --surface:    #131C30;
+  --surface-2:  #1A2540;
+  --text:       #E6E9F0;
+  --muted:      #9AA3B5;
+  --line:       #243049;
+  --line-strong:#34425F;
+  --accent:     #8394FF;
+  --accent-ink: #0D1424;
+  --accent-soft:rgba(131, 148, 255, 0.12);
+  --branch:     #E2A11B;
+  --live:       #3BD07F;
+  --selection:  rgba(131, 148, 255, 0.28);
 
-  --c-bg:      #F4F6EE;
-  --c-text:    #16231A;
-  --c-comment: #6B7A6F;
-  --c-key:     #7E5A0C;
-  --c-string:  #2A6342;
-  --c-fn:      #1B5271;
-  --c-num:     #8E440F;
-  --c-punct:   #4E5E54;
-  --c-var:     #8F332A;
+  --c-bg:      #101829;
+  --c-text:    #D9DEE8;
+  --c-comment: #7D879B;
+  --c-key:     #8EA0FF;
+  --c-string:  #7FD3A1;
+  --c-fn:      #D4A5FF;
+  --c-num:     #F0B04A;
+  --c-punct:   #9AA3B5;
+  --c-var:     #FF9A8F;
 }
 
 :root {
-  @include dark-tokens;
+  @include light-tokens;
 
-  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-  --body:    "Newsreader", Georgia, "Times New Roman", serif;
-  --mono:    "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --sans: "Schibsted Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-  --gutter: clamp(1.25rem, 5vw, 3.5rem);
-  --rule: 1px;
+  --step--1: 0.875rem;
+  --step-0:  1.0625rem;
+  --step-1:  1.25rem;
+  --step-2:  clamp(1.5rem, 1.2rem + 1vw, 1.875rem);
+  --step-3:  clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --step-4:  clamp(2.5rem, 1.4rem + 4.4vw, 4.75rem);
+
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --max: 76rem;
+  --radius-s: 6px;
+  --radius-m: 14px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 :root[data-theme="light"] { @include light-tokens; }
 :root[data-theme="dark"]  { @include dark-tokens; }
 
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { @include light-tokens; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @include dark-tokens; }
 }

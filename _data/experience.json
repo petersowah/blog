@@ -1,0 +1,62 @@
+{
+	"entries": [
+		{
+			"lane": "main",
+			"ref": "mizormor",
+			"current": true,
+			"role": "CTO",
+			"org": "Mizormor",
+			"url": "https://mizormor.com",
+			"period": "",
+			"summary": "Trip planning and tourism business management for travellers touring Africa.",
+			"highlights": [
+				"Lead engineering: architecture, the APIs the apps run on, and the build-versus-buy calls.",
+				"Own the platform end to end, from the operator tools to the traveller-facing apps."
+			]
+		},
+		{
+			"lane": "side",
+			"ref": "gadangme",
+			"role": "Community work",
+			"org": "GaDangme",
+			"url": "",
+			"period": "",
+			"summary": "Work with the GaDangme people of Greater Accra on the Ga language and the culture it carries.",
+			"highlights": []
+		},
+		{
+			"lane": "side",
+			"ref": "open-source",
+			"role": "Maintainer",
+			"org": "Open source",
+			"url": "https://github.com/petersowah",
+			"period": "",
+			"summary": "Laravel packages and Ruby gems that started as something I needed twice.",
+			"highlights": []
+		},
+		{
+			"lane": "main",
+			"ref": "kwarleyz",
+			"role": "Lead software engineer",
+			"org": "Kwarleyz Group",
+			"url": "https://kwarleyzgroup.com",
+			"period": "",
+			"summary": "Led the team that built JobsByForce, a hiring platform for African talent markets.",
+			"highlights": [
+				"Shipped embedding-based candidate matching across six countries.",
+				"Built a multi-agent hiring assistant, from job post to graded screening answers.",
+				"Designed the application state machine, with escrow and payments."
+			]
+		},
+		{
+			"lane": "main",
+			"ref": "expresspay",
+			"role": "Software engineer",
+			"org": "expressPay",
+			"url": "https://expresspaygh.com",
+			"period": "",
+			"summary": "Payments in Ghana: mobile money, cards, and bill payments for utilities and internet.",
+			"highlights": []
+		}
+	]
+}

@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<section class="page-head">
+  <div class="shell">
+    <h1 class="page-head__title">{{ page.title }}</h1>
+    {%- if page.lede %}<p class="page-head__lede">{{ page.lede }}</p>{%- endif %}
+  </div>
+</section>
+
+<div class="shell page-body">
+  {%- if site.posts.size == 0 %}
+  <div class="empty">
+    <p class="empty__title">New articles are on the way.</p>
+    <p class="empty__text">Follow the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> to get them first, or see <a href="{{ '/#work' | relative_url }}">what I’ve been building</a> in the meantime.</p>
+  </div>
+  {%- else %}
+  {%- assign tags = site.tags | sort %}
+  {%- if tags.size > 1 %}
+  <nav class="tagbar" aria-label="Filter by topic">
+    {%- for tag in tags %}
+    <a href="#{{ tag[0] | slugify }}">{{ tag[0] }} <span class="n">{{ tag[1] | size }}</span></a>
+    {%- endfor %}
+  </nav>
+  {%- endif %}
+
+  {% include post-list.html posts=site.posts limit=500 %}
+
+  {%- if tags.size > 1 %}
+  {%- for tag in tags %}
+  <section class="tag-group" id="{{ tag[0] | slugify }}">
+    <h2 class="tag-group__name">{{ tag[0] }}</h2>
+    {%- assign tag_posts = tag[1] %}
+    {% include post-list.html posts=tag_posts limit=500 %}
+  </section>
+  {%- endfor %}
+  {%- endif %}
+  {%- endif %}
+</div>

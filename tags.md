@@ -2,15 +2,16 @@
 layout: null
 permalink: /tags/
 sitemap: false
+noindex: true
 ---
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Archive — {{ site.title }}</title>
-<link rel="canonical" href="{{ '/archive/' | absolute_url }}">
-<meta http-equiv="refresh" content="0; url={{ '/archive/' | relative_url }}">
+<title>Writing - {{ site.title }}</title>
+<link rel="canonical" href="{{ '/writing/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/writing/' | relative_url }}">
 <meta name="robots" content="noindex">
 </head>
-<body><p>This page moved to <a href="{{ '/archive/' | relative_url }}">/archive/</a>.</p></body>
+<body><p>This page moved to <a href="{{ '/writing/' | relative_url }}">/writing/</a>.</p></body>
 </html>

@@ -1,0 +1,11 @@
+<ul class="posts">
+  {%- for post in include.posts limit: include.limit %}
+  <li class="post-row">
+    <a class="post-row__link" href="{{ post.url | relative_url }}">
+      <span class="post-row__title">{{ post.title }}</span>
+      {%- if post.description %}<span class="post-row__desc">{{ post.description }}</span>{%- endif %}
+      <time class="post-row__date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %Y" }}</time>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

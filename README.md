@@ -2,15 +2,16 @@
 
 # petersowah.dev
 
-Personal site and blog — [petersowah.dev](https://petersowah.dev)
+Personal site and blog - [petersowah.dev](https://petersowah.dev)
 
 Jekyll, with a custom theme. No CSS framework, no build step beyond Jekyll's own Sass.
 
 ## Design
 
-- **Palette** — kente-derived: green-black ground, kente gold, clay. Dark by default, with a sage-paper light mode. Both are defined once as token mixins in `_sass/_tokens.scss`.
-- **Type** — Bricolage Grotesque (display), Newsreader (body), JetBrains Mono (dates, tags, labels and code).
-- **Adinkra glyphs** — section markers in `_includes/glyph.html`, each chosen for its meaning: Nkyinkyim (versatility) on the home hero, Nkyimu (precision) over Writing, Fihankra (the enclosed house) on About, Sankofa (go back and fetch it) on the Archive, Adinkrahene as the logo mark.
+- **Palette** - cool paper and ink with a cobalt accent; kente gold is kept for branch lines in the experience graph. Light by default, deep navy dark mode. Tokens live in `_sass/_tokens.scss`.
+- **Type** - Schibsted Grotesk throughout; JetBrains Mono only for code, repo names and git refs.
+- **Experience graph** - career drawn as `git log --graph`: roles on the main line, side work on a branch. Rows come from `_data/experience.json` (`lane: main|side`).
+- **SEO** - `_includes/seo.html` emits meta, Open Graph, Twitter cards and JSON-LD (Person, WebSite, ProfilePage, BlogPosting, BreadcrumbList). Plus `robots.txt`, `site.webmanifest`, sitemap, and Netlify 301s in `_redirects`.
 
 ## Running it
 
@@ -23,11 +24,11 @@ bundle exec jekyll serve
 
 ```
 _sass/          tokens, base, and one partial per region
-_layouts/       default, post, page, about, archive
-_includes/      header, footer, glyph, marker, social, meta tags
-_data/          author.json, social.json
+_layouts/       default, post, page, about, writing
+_includes/      header, footer, contact, post-list, social, seo
+_data/          author.json, experience.json, work.json, projects.json, social.json
 _posts/         posts, front matter takes title, description, tags, feature_image
 ```
 
-Site-wide values — navigation, description, pagination — live in `_config.yml`.
+Site-wide values - navigation, description, pagination - live in `_config.yml`.
 Bio, stack list and social links live in `_data/`, not in templates.

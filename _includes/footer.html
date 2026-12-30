@@ -1,18 +1,10 @@
 <footer class="site-footer">
-  <div class="shell">
-    <div class="site-footer__inner">
-      <div>
-        <p class="footer-sign"><a href="{{ '/' | relative_url }}">Let’s build<br>something.</a></p>
-        <p class="footer-note">{{ site.data.author.short_bio }} Open to a good conversation about APIs, platform work or Laravel.</p>
-      </div>
-      <div>
-        <h2 class="footer-col__head">Find me</h2>
-        {% include social.html %}
-      </div>
+  <div class="shell site-footer__inner">
+    <div class="site-footer__id">
+      <p class="site-footer__name">{{ site.data.author.name }}</p>
+      <p class="site-footer__meta">{{ site.data.author.role }}, {{ site.data.author.company }}. Based in {{ site.data.author.location }}.</p>
     </div>
-    <div class="footer-bar">
-      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.data.author.name }} — {{ site.data.author.location }}</p>
-      <p><a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
-    </div>
+    {% include social.html %}
+    <p class="site-footer__fine">&copy; {{ 'now' | date: "%Y" }} {{ site.data.author.name }}. <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>
   </div>
 </footer>

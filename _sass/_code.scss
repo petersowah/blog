@@ -4,19 +4,18 @@ code, pre, kbd, samp { font-family: var(--mono); font-variant-ligatures: none; }
   font-size: 0.86em;
   padding: 0.12em 0.4em;
   border-radius: 2px;
-  background: var(--gold-soft);
-  color: var(--gold);
+  background: var(--surface-2);
+  color: var(--text);
   word-break: break-word;
 }
 
 .prose pre,
 .prose .highlighter-rouge,
 .prose .highlight {
-  max-width: 48rem;
 }
 
 .highlighter-rouge, pre.highlight, div.highlight {
-  margin: 2rem auto;
+  margin: 1.75rem 0;
 }
 
 pre {
@@ -24,8 +23,7 @@ pre {
   background: var(--c-bg);
   color: var(--c-text);
   border: var(--rule) solid var(--line);
-  border-left: 2px solid var(--gold);
-  border-radius: 0;
+  border-radius: var(--radius-s);
   padding: 1.15rem 1.25rem;
   font-size: 0.8125rem;
   line-height: 1.7;
@@ -49,6 +47,6 @@ pre code {
 .highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .il { color: var(--c-num); }
 .highlight .p, .highlight .nt { color: var(--c-punct); }
 .highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi, .highlight .na { color: var(--c-var); }
-.highlight .gd { color: var(--clay); }
+.highlight .gd { color: var(--c-var); }
 .highlight .gi { color: var(--c-string); }
-.highlight .err { color: var(--clay); }
+.highlight .err { color: var(--c-var); }

@@ -1,0 +1,17 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "name": "{{ site.title }}",
+  "short_name": "Peter Sowah",
+  "description": {{ site.description | jsonify }},
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F4F1",
+  "theme_color": "#2B45E0",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

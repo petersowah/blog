@@ -1,16 +1,14 @@
 <header class="masthead">
   <div class="shell masthead__inner">
-    <a class="brand" href="{{ '/' | relative_url }}">
-      {% include glyph.html name="adinkrahene" class="brand__mark glyph--round" label="Adinkrahene" %}
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">
+      <span class="brand__mark" aria-hidden="true">ps</span>
       <span class="brand__name">{{ site.title }}</span>
     </a>
 
     <nav class="nav" aria-label="Main">
       <ul class="nav__list" id="nav-list">
         {%- for item in site.navigation %}
-        <li>
-          <a class="nav__link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.text }}</a>
-        </li>
+        <li><a class="nav__link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.text }}</a></li>
         {%- endfor %}
       </ul>
 
@@ -19,8 +17,10 @@
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
       </button>
 
+      <a class="btn btn--small masthead__cta" href="{{ '/#contact' | relative_url }}">Get in touch</a>
+
       <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
       </button>
     </nav>
   </div>

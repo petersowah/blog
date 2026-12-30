@@ -1,7 +1,16 @@
 ---
-layout: archive
-title: Archive
+layout: null
 permalink: /archive/
-lede: "Writing, grouped by what it's about."
-description: "An archive of Peter Sowah's writing on PHP, Laravel, Ruby, JavaScript, APIs and databases, grouped by tag."
+sitemap: false
 ---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Writing - {{ site.title }}</title>
+<link rel="canonical" href="{{ '/writing/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/writing/' | relative_url }}">
+<meta name="robots" content="noindex">
+</head>
+<body><p>This page moved to <a href="{{ '/writing/' | relative_url }}">/writing/</a>.</p></body>
+</html>

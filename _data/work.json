@@ -1,0 +1,30 @@
+{
+	"featured": [
+		{
+			"name": "JobsByForce",
+			"url": "https://jobsbyforce.ai",
+			"role": "Led engineering at Kwarleyz Group",
+			"line": "A hiring platform built for African talent markets.",
+			"problem": "Job titles mean different things in Lagos, Nairobi and Cairo, so keyword search matches the wrong people. Matching had to work on meaning.",
+			"built": [
+				"Candidate-to-role matching on embeddings, with listings crawled across Nigeria, Kenya, Ghana, South Africa, Egypt and Algeria.",
+				"An AI assistant on each side of the hire: one guides candidates through applying, a multi-agent system takes employers from job post to graded screening answers.",
+				"An application state machine with escrow and payments built in."
+			],
+			"stack": ["Supabase", "Deno edge functions", "Next.js", "LangGraph", "Postgres"]
+		},
+		{
+			"name": "Mizormor",
+			"url": "https://mizormor.com",
+			"role": "CTO",
+			"line": "Trip planning and tourism business management for travellers touring Africa.",
+			"problem": "Travel across Africa runs on WhatsApp threads and spreadsheets. Operators need one place to plan, sell and run a trip.",
+			"built": [
+				"The platform architecture and the APIs the web and mobile apps run on.",
+				"Operator tooling for planning, pricing and managing trips.",
+				"The engineering team and the process it ships with."
+			],
+			"stack": ["Laravel", "TypeScript", "Python", "Postgres", "Redis"]
+		}
+	]
+}

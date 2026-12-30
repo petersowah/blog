@@ -2,7 +2,7 @@
 layout: post
 published: false
 title:  "Using UUIDs with Spatie Laravel Permission Package"
-description: "Spatie's permission package assumes auto-incrementing keys. Here is what to change — migrations, traits and model boot — to run it on UUID primary keys."
+description: "Spatie's permission package assumes auto-incrementing keys. Here is what to change - migrations, traits and model boot - to run it on UUID primary keys."
 date: 2019-04-05
 feature_image: /images/posts/2019/laravel-uuid.jpeg 
 tags: [laravel, php]
