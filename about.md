@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /about/
 lede: "CTO at Mizormor, in Accra. I build platforms for African markets, and I write down what I learn so the next person spends less time on it."
-description: "About Peter Sowah: CTO at Mizormor, former lead engineer on JobsByForce, Laravel open-source maintainer and community organiser in Accra, Ghana."
+description: "About Peter Sowah: CTO at Mizormor, software engineer with 11+ years of experience, former lead engineer on JobsByForce, Laravel open-source maintainer and community organiser in Accra, Ghana."
 ---
 
 I live in Accra, Ghana. Most of my day is PHP, Python and TypeScript, with Ruby for the things I build for myself. Laravel is where I'm most at home - I've shipped enough with it to know both why people love it and where it will bite you.
@@ -22,7 +22,15 @@ It runs on Supabase and Deno edge functions, with a Next.js front end that also 
 
 Alongside it I built internal tools for the group: Watchtower, which watches uptime, SSL certificates, DNS and domain expiry across our domains and alerts on Slack and Telegram, and OmniPulse, which turns hotel trial balances arriving by email into journal entries in QuickBooks Online without anyone retyping them.
 
-Earlier, I worked on payments at [expressPay](https://expresspaygh.com){:target="_blank" rel="noopener"}: mobile money, cards, and bill payments for utilities across Ghana.
+Since 2022 I've also led full-stack development at Craft Education on HUNU, a clinical session-reporting platform on Laravel and Filament. The interesting part there is that it has to work offline: sessions are logged in a PWA with an IndexedDB outbox and sync when the connection comes back. It also writes personalised learning plans from parents' assessments, using OpenAI.
+
+Before that I spent two years on contract at Float, a cloud accounting product, where I ran a phased migration from Symfony to Ruby on Rails without taking it down. At Walulel I led a nine-person team through three product launches, including WaPatron, a geospatial app, and a geo-fencing SaaS for gated estates.
+
+Earlier, I worked on payments at [expressPay](https://expresspaygh.com){:target="_blank" rel="noopener"}: mobile money, cards, and bill payments for utilities across Ghana. While there I supervised the team that built Ghana's national Business Operating Permit platform for the Ministry of Local Government.
+
+I started out in 2014 at Clickonate, writing APIs for Android apps, and then spent three years at The Cobalt Partners building custom software for clients like Vodafone Ghana and 3News. That's where I brought in GitLab CI and cut our deploy time by nearly three quarters. Along the way I built an e-learning platform for the Bank of Kigali on contract.
+
+I studied Computer Science at the University of Ghana. The full history, with dates, is in my [resume]({{ site.data.author.resume | relative_url }}){:download=""}.
 
 ### Open source
 

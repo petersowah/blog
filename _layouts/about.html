@@ -16,6 +16,9 @@ layout: default
       <div><dt>Role</dt><dd>{{ author.role }}, <a href="{{ author.company_url }}" target="_blank" rel="noopener">{{ author.company }}</a></dd></div>
       <div><dt>Based in</dt><dd>{{ author.location }} ({{ author.timezone }})</dd></div>
       <div><dt>Works in</dt><dd>Laravel, TypeScript, Python, Postgres</dd></div>
+      <div><dt>Experience</dt><dd>{{ author.experience_years }} years</dd></div>
+      <div><dt>Studied</dt><dd>{{ author.education.degree }}, <a href="{{ author.education.school_url }}" target="_blank" rel="noopener">{{ author.education.school }}</a></dd></div>
+      <div><dt>Resume</dt><dd><a href="{{ author.resume | relative_url }}" download>Download PDF</a></dd></div>
       <div><dt>Open to</dt><dd>{{ author.open_to }}</dd></div>
     </dl>
     {% include social.html %}

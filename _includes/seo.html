@@ -78,7 +78,7 @@ seo_type = "website" -%}{%- endif -%}
 "description": {{ author.bio | jsonify }}, "worksFor": { "@type":
 "Organization", "name": "{{ author.company }}", "url": "{{ author.company_url
 }}" }, "address": { "@type": "PostalAddress", "addressLocality": "Accra",
-"addressCountry": "GH" }, "knowsAbout": [{%- for group in author.stack -%}{%-
+"addressCountry": "GH" }, "alumniOf": { "@type": "CollegeOrUniversity", "name": {{ author.education.school | jsonify }}, "url": "{{ author.education.school_url }}" }, "knowsAbout": [{%- for group in author.stack -%}{%-
 for tool in group.tools -%}{{ tool | jsonify }}{%- unless forloop.last -%},{%-
 endunless -%}{%- endfor -%}{%- unless forloop.last -%},{%- endunless -%}{%-
 endfor -%}, "API design", "Software architecture", "Engineering leadership"],

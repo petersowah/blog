@@ -13,6 +13,7 @@ layout: default
       <div class="hero__actions">
         <a class="btn" href="#work">See my work</a>
         <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        <a class="btn btn--ghost" href="{{ author.resume | relative_url }}" download>Download resume</a>
       </div>
     </div>
 
@@ -56,7 +57,7 @@ layout: default
   <div class="shell">
     <header class="section__head">
       <h2 class="section__title" id="experience-title">Experience</h2>
-      <p class="section__note">Read it like <code>git log --graph</code>: roles on the main line, side work branching off it. Newest first.</p>
+      <p class="section__note">Read it like <code>git log --graph</code>: roles on the main line, side work branching off it. Newest first. {{ author.experience_years }} years in, <a href="{{ author.resume | relative_url }}" download>resume as a PDF</a>.</p>
     </header>
 
     {%- assign entries = site.data.experience.entries %}

@@ -12,11 +12,16 @@
 	"company": "Mizormor",
 	"company_url": "https://mizormor.com",
 	"open_to": "Advisory, technical due diligence, and good conversations about APIs and platform work.",
+	"resume": "/assets/peter-sowah-resume.pdf",
+	"experience_years": "11+",
+	"education": { "degree": "BSc Computer Science", "school": "University of Ghana", "school_url": "https://www.ug.edu.gh" },
 	"stack": [
-		{ "area": "Backend", "tools": ["PHP", "Laravel", "Go", "Ruby", "Python", "FastAPI"] },
-		{ "area": "Frontend", "tools": ["TypeScript", "Next.js"] },
-		{ "area": "Data", "tools": ["Postgres", "Supabase", "Redis"] },
-		{ "area": "AI", "tools": ["LangGraph", "Embeddings", "Multi-agent systems"] },
-		{ "area": "Infrastructure", "tools": ["Docker", "Deno edge functions", "AWS"] }
+		{ "area": "Backend", "tools": ["PHP", "Laravel", "Symfony", "Go", "Ruby", "Ruby on Rails", "Node.js", "Python", "FastAPI"] },
+		{ "area": "Frontend", "tools": ["TypeScript", "Next.js", "React", "Vue.js", "Inertia", "Livewire", "Filament"] },
+		{ "area": "APIs", "tools": ["REST", "GraphQL", "OAuth 2.0", "OpenAPI"] },
+		{ "area": "Data", "tools": ["Postgres", "PostGIS", "MySQL", "MongoDB", "Supabase", "Redis"] },
+		{ "area": "AI", "tools": ["LangGraph", "OpenAI", "Embeddings", "Multi-agent systems"] },
+		{ "area": "Infrastructure", "tools": ["AWS", "Docker", "Deno edge functions", "Nginx", "GitHub Actions", "GitLab CI"] },
+		{ "area": "Testing", "tools": ["PHPUnit", "Pest", "RSpec", "Jest"] }
 	]
 }

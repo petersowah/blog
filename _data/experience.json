@@ -40,25 +40,114 @@
 			"role": "Lead software engineer",
 			"org": "Kwarleyz Group",
 			"url": "https://kwarleyzgroup.com",
-			"period": "",
+			"period": "2025",
 			"summary": "Led engineering across the group's platforms, including JobsByForce, a hiring platform for African talent markets.",
 			"highlights": [
 				"Shipped embedding-based candidate matching across six countries.",
 				"Built a multi-agent hiring assistant, from job post to graded screening answers.",
 				"Designed the application state machine, with escrow and payments.",
+				"Built and maintained the Docker build-and-deploy pipelines to AWS ECR and ECS, and fixed the registry authentication issues that were breaking releases.",
+				"Led a security review of a third-party cybersecurity vendor's proposal, and negotiated it down to a smaller, cheaper engagement covering account management, email and a JobsByForce penetration test.",
+				"Drove the JobsByForce partnership with SWIM, positioning the platform as the technology behind SWIM's enrolment and job-placement workflows.",
 				"Built Watchtower, a domain monitoring service tracking uptime, SSL expiry, DNS changes and WHOIS expiry, with Slack and Telegram alerts and a token-authenticated REST API.",
 				"Built OmniPulse, which pulls hotel trial balances from Microsoft 365 email, parses them, and posts balanced journal entries to QuickBooks Online on a queue."
 			]
 		},
 		{
 			"lane": "main",
+			"ref": "craft-education",
+			"role": "Senior software developer",
+			"org": "Craft Education",
+			"url": "",
+			"period": "Mar 2022 – present",
+			"summary": "Lead full-stack development of HUNU, a clinical session-reporting platform built on Laravel 12 and Filament v5.",
+			"highlights": [
+				"Designed offline-first session logging as a PWA, with a Dexie.js and IndexedDB outbox so data is captured reliably on poor connections.",
+				"Added a GraphQL API so clients fetch only the data they need, cutting development effort by about 15% compared with REST.",
+				"Integrated TextIt's REST API for WhatsApp messaging, shipping features 33% faster and raising user engagement.",
+				"Built an OpenAI-powered system that reads parents' assessments of their children and writes summary reports with personalised learning plans."
+			]
+		},
+		{
+			"lane": "side",
+			"ref": "float",
+			"role": "Senior software developer (contract)",
+			"org": "Float",
+			"url": "",
+			"period": "Dec 2021 – Dec 2023",
+			"summary": "Cloud accounting software with AI built in, alongside my full-time role.",
+			"highlights": [
+				"Led development of the AI features in the accounting product, making financial reports 26% faster to produce.",
+				"Ran a phased migration from Symfony to Ruby on Rails while keeping 99.9% uptime.",
+				"Managed two developers through a customer-data migration that made queries 17% faster."
+			]
+		},
+		{
+			"lane": "main",
+			"ref": "walulel",
+			"role": "Senior software developer",
+			"org": "Walulel",
+			"url": "",
+			"period": "Mar 2020 – Dec 2021",
+			"summary": "Geospatial and property technology products, including WaPatron and a geo-fencing SaaS for gated communities.",
+			"highlights": [
+				"Led a nine-person team that launched three flagship products, with 23% fewer support tickets and 85% post-launch satisfaction.",
+				"Designed the systems behind four products, including WaPatron, a geospatial app with more than 1,200 active users.",
+				"Built a geo-fencing SaaS for gated communities and estates that raised engagement by about 35% and conversions by about 25% after launch.",
+				"Mentored junior developers and ran debugging and refactoring workshops."
+			]
+		},
+		{
+			"lane": "main",
 			"ref": "expresspay",
-			"role": "Software engineer",
+			"role": "Senior software developer",
 			"org": "expressPay",
 			"url": "https://expresspaygh.com",
-			"period": "",
+			"period": "Aug 2018 – Apr 2019",
 			"summary": "Payments in Ghana: mobile money, cards, and bill payments for utilities and internet.",
-			"highlights": []
+			"highlights": [
+				"Designed a service-oriented backend with monitoring and fault tolerance built in for high availability.",
+				"Supervised a four-person team building Ghana's national Business Operating Permit platform for the Ministry of Local Government, which tracks permit revenue across the MMDAs."
+			]
+		},
+		{
+			"lane": "side",
+			"ref": "nosmay",
+			"role": "Senior software engineer (contract)",
+			"org": "Nosmay Company Limited",
+			"url": "",
+			"period": "Jul 2017 – Jul 2018",
+			"summary": "An e-learning platform for the Bank of Kigali, alongside my full-time role.",
+			"highlights": [
+				"Built the platform the Bank of Kigali uses to onboard and train staff, with interactive courses, video and assessments.",
+				"Handled DevOps and Linux server provisioning across environments."
+			]
+		},
+		{
+			"lane": "main",
+			"ref": "cobalt-partners",
+			"role": "Senior software engineer",
+			"org": "The Cobalt Partners",
+			"url": "",
+			"period": "Aug 2015 – Jul 2018",
+			"summary": "Custom enterprise software in PHP, Ruby and JavaScript for clients across several industries. Promoted to senior in July 2017.",
+			"highlights": [
+				"Introduced GitLab CI and reworked team workflows, cutting deployment time by 73%.",
+				"Built more than 40 APIs in Laravel, Lumen, Ruby on Rails and Node.js.",
+				"Built custom WordPress themes and plugins for clients including Vodafone Ghana and 3News."
+			]
+		},
+		{
+			"lane": "main",
+			"ref": "clickonate",
+			"role": "Software developer",
+			"org": "Clickonate Limited",
+			"url": "",
+			"period": "Oct 2014 – Jun 2015",
+			"summary": "Web and mobile clients in Laravel, jQuery and AngularJS, and the REST APIs behind a set of Android apps.",
+			"highlights": [
+				"Designed and tuned the databases behind the Android apps' APIs, and deployed the APIs."
+			]
 		}
 	]
 }
