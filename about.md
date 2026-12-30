@@ -20,6 +20,8 @@ JobsByForce matches candidates to roles on embeddings rather than keyword search
 
 It runs on Supabase and Deno edge functions, with a Next.js front end that also ships as a mobile build. Most of the interesting problems were in the matching - deciding what a good match actually is, in a market where job titles mean different things in different countries.
 
+Alongside it I built internal tools for the group: Watchtower, which watches uptime, SSL certificates, DNS and domain expiry across our domains and alerts on Slack and Telegram, and OmniPulse, which turns hotel trial balances arriving by email into journal entries in QuickBooks Online without anyone retyping them.
+
 Earlier, I worked on payments at [expressPay](https://expresspaygh.com){:target="_blank" rel="noopener"}: mobile money, cards, and bill payments for utilities across Ghana.
 
 ### Open source

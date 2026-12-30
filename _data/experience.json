@@ -41,11 +41,13 @@
 			"org": "Kwarleyz Group",
 			"url": "https://kwarleyzgroup.com",
 			"period": "",
-			"summary": "Led the team that built JobsByForce, a hiring platform for African talent markets.",
+			"summary": "Led engineering across the group's platforms, including JobsByForce, a hiring platform for African talent markets.",
 			"highlights": [
 				"Shipped embedding-based candidate matching across six countries.",
 				"Built a multi-agent hiring assistant, from job post to graded screening answers.",
-				"Designed the application state machine, with escrow and payments."
+				"Designed the application state machine, with escrow and payments.",
+				"Built Watchtower, a domain monitoring service tracking uptime, SSL expiry, DNS changes and WHOIS expiry, with Slack and Telegram alerts and a token-authenticated REST API.",
+				"Built OmniPulse, which pulls hotel trial balances from Microsoft 365 email, parses them, and posts balanced journal entries to QuickBooks Online on a queue."
 			]
 		},
 		{
